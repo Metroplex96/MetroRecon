@@ -1,5 +1,3 @@
-# MetroRecon
-
 MetroRecon
 
 Understand what you're finding, why it matters and how to think about it.
